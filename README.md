@@ -1,4 +1,4 @@
 # apnacollege
 this is my first git repository
 <br>
-author - harshita verthi
+author - harshita (Harshu-v)
